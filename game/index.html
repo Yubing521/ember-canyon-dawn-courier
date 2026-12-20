@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ember Canyon: Dawn Courier</title>
+<style>
+  html, body { margin: 0; height: 100%; background: #1a0f14; overflow: hidden; }
+  body { display: grid; place-items: center; font-family: Georgia, 'Times New Roman', serif; }
+  #wrap { position: relative; width: min(100vw, 177.78vh); aspect-ratio: 16 / 9; }
+  canvas { width: 100%; height: 100%; display: block; background: #2b1622; }
+  #hint {
+    position: absolute; left: 50%; bottom: 10px; transform: translateX(-50%);
+    color: #ffe9c9; background: rgba(26, 12, 18, .55); padding: 4px 14px;
+    border: 1px solid rgba(255, 201, 138, .45); border-radius: 999px;
+    font-size: 14px; letter-spacing: .04em; white-space: nowrap; pointer-events: none;
+  }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="1280" height="720"></canvas>
+  <div id="hint">Mouse steers &middot; hold mouse to boost &middot; W/S throttle &middot; C camera &middot; P pause &middot; R restart</div>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
